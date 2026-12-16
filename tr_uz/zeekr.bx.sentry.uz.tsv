@@ -1,0 +1,57 @@
+string	app_name	Qoʻriqlash
+string	cancel	Bekor
+string	check	Koʻrish
+string	common_confirm	OK
+string	common_know	Tushunarli
+string	confirm	OK
+string	error_a11y_label	Xato: notoʻgʻri
+string	gif_record_text	Yozilmoqda
+string	guard_mode	Qoʻriqlash
+string	guide	Qoʻriqlash rejimi batareyani sarflaydi va 20% dan pastda oʻchadi. Ishga tushsa, baland signal chalinadi, shuning uchun mashinada odam yoki hayvon qoldirmang.
+string	guide_page1_desc	Kuzatuv mashina qulflangach 30 soniyadan keyin boshlanadi. Yaqinda odam yoki gʻayrioddiy titrash boʻlsa, oldin va keyingi bir daqiqalik video yoziladi.
+string	guide_page1_desc2	Titrashda avariya chiroqlari yonadi, signal chalinadi va ilovaga xabar keladi.
+string	guide_page1_title	Ishlashi
+string	guide_page2_desc	Quvvat 20% dan pastda oʻchadi.
+string	guide_page2_desc2	Quvvatni tejash uchun rejim faqat shu safar yoqiladi. Harakat boshlansa oʻchadi; keyingi safar qayta yoqing.
+string	guide_page2_title	Avto oʻchish
+string	guide_page3_desc	USB fleshka boʻlmasa, ichki xotiradan 8 GB gacha ishlatiladi. Toʻlganda eng eski videolar oʻchiriladi.
+string	guide_page3_desc2	Ichki xotirani asrash uchun koʻrsatilgandek USB fleshka ulang. Format FAT32, hajmi 256 GB gacha.
+string	guide_page3_title	USB ulang
+string	guide_page4_desc	• Yorugʻlik kam yoki kamera kir boʻlsa, aniqlash sustlashadi. \n• Sekin oʻtayotganlar yolgʻon signal berishi mumkin. \n• Yengil tirnalish va turtki sezilmaydi. \n• Uy hayvoni, dam olish va boshqa rejimlarda ishlamaydi.
+string	guide_page4_desc_2	Diqqat: ishga tushsa baland signal chalinadi, ichkarida odam yoki hayvon qoldirmang. Video yoziladi; faqat qonun ruxsat bergan joyda foydalaning.
+string	guide_page4_title	Cheklovlar
+string	hv_failure	Tizim nosoz, yoqib boʻlmaydi. Servisga murojaat qiling
+string	i_konw	Tushunarli
+string	konw	Tushunarli
+string	never_no_hint	Koʻrsatilmasin
+string	no_usb_found	Qoʻriqlash yoqilgan, lekin USB topilmadi. Signal ishlaydi, video saqlanmaydi. Tekshiring:\n· USB toʻgʻri ulangan \n· Hajmi 512 MB dan 256 GB gacha \n· Formati FAT32 \n· Fleshka buzilmagan
+string	percent	Jarayon: %s %%
+string	report_hint	*Turargoh yonidagi narsalar notoʻgʻri aniqlanishi mumkin. Sinov talqinida aniqlash yaxshilanmoqda
+string	safe_security_sentinel_mode_user_agreement	Kelishuv
+string	safe_security_sentinel_mode_user_agreement_content	Yoqilganda tashqi kameralar maʼlumot yozadi va qayta ishlaydi. Mahalliy qonunlarga rioya qiling va faqat ruxsat etilgan joyda foydalaning; aks holda javobgarlik sizda.
+string	sentinel_mode_description_1	Ishlashi
+string	sentinel_mode_description_10	Ishga tushsa baland signal chalinadi, mashinada odam yoki hayvon qoldirmang. Video yoziladi; jamoat joylarida foydalanmang
+string	sentinel_mode_description_3	Bildirishnoma
+string	sentinel_mode_description_4	Mashina holatini darhol bilish uchun ZEEKR bildirishnomalarini yoqing
+string	sentinel_mode_description_5	USB ulang
+string	sentinel_mode_description_7	Sarf
+string	sentinel_mode_description_8	Funksiya quvvat sarflaydi va 20% dan pastda oʻchadi. Tejash uchun faqat shu safar yoqiladi
+string	sentinel_mode_description_9	Eslatma
+string	sentry_is_aactive	Qoʻriqlash faol
+string	sentry_mode	Qoʻriqlash
+string	sentry_mode_activation	Qoʻriqlash faol
+string	sentry_mode_report	Qoʻriqlash hisoboti
+string	sentry_mode_text	Qoʻriqlash
+string	sentry_report_alarm	Xavfli hodisalar: %1$s.
+string	sentry_report_alert	Kichik xavflar: %1$s,
+string	sentry_report_norisk	Xavf aniqlanmadi. Oq yoʻl.
+string	sentry_report_time	Mashina %1$s soat %2$s daqiqa qoʻriqlandi,
+string	sentry_report_usbr	USB fleshka sekin, videolar yozilmay qolishi mumkin. Uni almashtiring.
+string	soc_insufficient	Quvvat kam, yoqib boʻlmaydi. 25% dan yuqori boʻlishi kerak
+string	usb_insufficient	USB da joy kam, videolar saqlanmasligi mumkin. Joy boʻshating
+string	usb_not_space	Qoʻriqlash yoqilgan. USB da 2 GB dan kam joy (10 daqiqadan kam yozuv). Joy boʻshating
+string	usb_storage_slow	Qoʻriqlash yoqilgan. USB sekin, videolar toʻliq boʻlmasligi mumkin. Fleshka talablarini qoʻllanmadan koʻring
+string	zeekr_back	orqaga
+string	zeekr_cancel	bekor
+string	zeekr_loading	yuklanmoqda
+string	zeekr_show_psw	koʻrsatish

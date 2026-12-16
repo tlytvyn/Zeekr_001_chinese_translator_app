@@ -1,0 +1,65 @@
+array	wind_mode_content	Своб. ‖ Обдув ‖ Фокус ‖ Мимо
+string	app_name	Климат
+string	at_least_one_vent_open_driver	Оставьте открытым один дефлектор водителя
+string	at_least_one_vent_open_passenger	Оставьте открытым дефлектор пассажира
+string	back_row	Сзади
+string	close_fragrance_by_close_driver_right_vent	Дефлектор закрыт, аромат выключен
+string	content_desc_auto	АВТО
+string	content_desc_disabled	ОТКЛЮЧЕНО
+string	content_desc_inner	ВНУТР.
+string	content_desc_off	ВЫКЛ
+string	content_desc_outer	ВНЕШН.
+string	crashinfo	Ошибка приложения, выполняется перезапуск
+string	done	Готово
+string	fragrance_install	Установить или заменить аромат?
+string	fragrance_install_tips1	Шаг 1: откройте бардачок и сдвиньте защёлку вправо
+string	fragrance_install_tips2	Шаг 2: опустите блок ароматизации и вставьте капсулу
+string	fragrance_install_title	Установка
+string	fragrance_low_toast	Мало аромата, замените
+string	fragrance_related_text	С ароматом открываются нужные дефлекторы
+string	fragrance_slot_low_notice	Слот %1$s [%2$s]: аромат кончился, замените
+string	fragrance_system	Ароматы
+string	front_row	Перед
+string	game_view_content_description	Режим игры
+string	heat	Нагрев
+string	left_driver_vent_open	Сначала включите обдув в лицо
+string	low_config_tips	Сначала включите обдув в лицо или ноги
+string	no_fragrance_installed	Нет аромата
+string	rapid_cool	Охлаждение
+string	rapid_hot	Обогрев
+string	right_passenger_vent_open	Включите обдув пассажира
+string	seat_all_close	Выкл.
+string	setting_overheat_protection_content	Внимание! Не оставляйте детей и животных в машине! Защита от перегрева не спасает от травм и гибели
+string	sync	Синхр.
+string	tab_climate	Климат
+string	tab_fragrance	Аромат
+string	tab_seat	Кресла
+string	temperature_high	Макс.
+string	temperature_low	Мин.
+string	temperature_off	ВЫКЛ
+string	textID_climate_auto_refresh_hint	Нужен бодрящий аромат (например, № 9). Он включится сам, когда система заметит усталость водителя
+string	textID_climate_auto_refresh_option	Бодрить водителя
+string	textID_climate_co2_level_info	Следит за уровнем CO₂ в салоне и предупреждает
+string	textID_climate_co2_level_option	Контроль CO₂
+string	textID_climate_fra_intensity	Сила
+string	textID_climate_head_climate_settings	Климат
+string	textID_climate_head_fra_system	Ароматы
+string	textID_climate_open_window_info	Предупредит, если открытые окна мешают климату
+string	textID_climate_open_window_option	Контроль окон
+string	textID_climate_over_protect_info	До 24 часов после ухода температура в салоне держится ниже 40℃. Не работает при заряде 20% и ниже
+string	textID_climate_over_protect_option	Защита от перегрева
+string	textID_climate_title_air_quality	Воздух
+string	textID_general_close	Закр.
+string	text_fragrance_off	Выкл
+string	text_pm25	Контроль PM2.5
+string	text_pm25_content	Следит за уровнем PM2.5 в салоне и предупреждает
+string	text_steering_heating	Автообогрев руля
+string	text_steering_heating_content	Греет руль в холод. Не работает в режиме Eco
+string	tips_touch_climate_move	Двойное касание закроет обдув
+string	toast_wash_mode_on	Сейчас нельзя. Выйдите из режима мойки
+string	unknown_fragrance	Неизвестно
+string	vent	Вент.
+string	zeekr_back	назад
+string	zeekr_cancel	отмена
+string	zeekr_loading	загрузка…
+string	zeekr_show_psw	показать

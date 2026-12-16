@@ -1,0 +1,70 @@
+array	ar_capture	Suratga
+array	ar_finish	Toʻxta
+array	ar_other_again	Yana
+array	ar_start	Boshla
+array	ar_to_gallery	Galereya
+string	app_name	Kamera
+string	close_recording	Toʻxtatish
+string	dialog_text_body_format	Formatlansinmi?
+string	dialog_text_button_cancel	Bekor
+string	dialog_text_button_confirm	OK
+string	duration_set_success	Yozuv vaqti saqlandi
+string	emergency_set_success	Favqulodda yozuv vaqti saqlandi
+string	open_recording	Yozish
+string	resolution_set_success	Tiniqlik saqlandi
+string	setting_btn_text_dvr_format_sdcard	Format
+string	setting_text_dvr_audio_record	DVR ovozi
+string	setting_text_dvr_format_sdcard	Kartani formatlash
+string	setting_text_dvr_video_record	Registrator
+string	setting_text_real_time_location	Joylashuv
+string	setting_text_real_time_speed	Tezlik
+string	setting_text_shutter_sound	Surat ovozi
+string	setting_text_time_token	Taymer
+string	setting_text_video_record_time	Yozuv vaqti
+string	setting_text_video_record_time_five	5 daqiqa
+string	setting_text_video_record_time_one	1 daq
+string	setting_text_video_record_time_three	3 daq
+string	setting_text_video_resolution	Tiniqlik
+string	textID_btn_done	Tayyor
+string	textID_btn_edit	Tahrir
+string	textID_btn_i_know	Tushunarli
+string	textID_btn_restore	Tiklash
+string	textID_camera_streaming_adjust_info	Oʻlchamni oʻzgartirish uchun torting
+string	textID_camera_streaming_press_3s	3 s bosing
+string	textID_camera_streaming_reminder	Oʻlchamni oʻzgartirish uchun 3 s bosib turing.
+string	textID_toast_gif_complete	GIF tayyor. GIF galereyasida koʻring.
+string	textID_toast_gif_loading	GIF yaratilmoqda. Jami 1 ta. Kuting…
+string	textID_toast_gifs_loading	GIF yaratilmoqda. Jami %d ta. Kuting…
+string	text_call_offhook	Liniya band, keyinroq urining
+string	text_camera_id_not_exist_dvr	Almashmadi: DVR yoʻq.
+string	text_camera_id_not_exist_front_more	Old kameraga oʻtildi
+string	text_camera_id_not_exist_inner	Almashmadi: chat kamerasi yoʻq.
+string	text_camera_id_not_exist_inner_more	Ichki kameraga oʻtildi
+string	text_camera_id_not_exist_more	Boshqa kamera yoʻq
+string	text_camera_id_not_exist_rear_more	Orqa kameraga oʻtildi
+string	text_camera_state_disconnected	Kamera uzilgan
+string	text_camera_state_error	Kamera xatosi, kodi %d
+string	text_emergency_video_recorder_failed	Favqulodda yozuv xatosi
+string	text_emergency_video_recorder_finish	Favqulodda yozuv tugadi
+string	text_emergency_video_recorder_start	Favqulodda yozuv boshlandi
+string	text_gif	GIF
+string	text_gif_composite_error_exception_with_number	GIF xatosi. Nomaʼlum nosozlik. Navbatda yana %d ta.
+string	text_gif_composite_error_file_to_small_with_number	GIF xatosi. Fayl juda kichik. Navbatda yana %d ta.
+string	text_gif_composite_error_time_to_short_with_number	GIF xatosi. Yozuv juda qisqa. Navbatda yana %d ta.
+string	text_gif_composite_error_with_number	GIF xatosi. Navbatda yana %d ta.
+string	text_gif_composite_start	GIF yaratilmoqda. Kuting…
+string	text_memory_not_enough	Xotira yetarli emas, joy boʻshating
+string	text_overlay_unit_car_speed	%dkm/soat
+string	text_permission_denied	Ruxsat yoʻq
+string	text_photo	Surat
+string	text_time_lapse	Taymlaps
+string	text_time_taken	Davomiyligi
+string	text_video	Video
+string	user_agreement_cancel	Rad etish
+string	user_agreement_confirm	Roziman
+string	user_agreement_content	        Amaldagi qonunlarga koʻra, harbiy boshqaruv hududlari, mudofaa fani va sanoati obyektlari, tuman va undan yuqori darajadagi partiya va davlat idoralari davlat siri boʻlishi mumkin, mashina tashqarisidagi yuz va davlat raqami tasvirlari esa boshqalarning shaxsiy maʼlumoti boʻlib, qonun bilan himoyalanadi. Bu funksiya tashqi tasvirni yozgani uchun uni yoqishda va yozuvlarni ulashishda qonun talablariga qatʼiy rioya qiling, davlat siri va boshqalarning huquqlarini buzmang. Yozuvlar mashinadagi qurilmada saqlanadi, Zeekr bu maʼlumotni olmaydi va ishlatmaydi. \n        Yuqoridagilarni aniq tushundingizmi va funksiyani yoqishga rozimisiz?
+string	user_agreement_title	Yoʻriqnoma
+string	video_stop_hint	Yozuv saqlandi
+string	zeekr_back	orqaga
+string	zeekr_cancel	bekor
+string	zeekr_show_psw	koʻrsatish

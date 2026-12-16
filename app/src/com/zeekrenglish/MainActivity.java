@@ -48,6 +48,8 @@ public class MainActivity extends Activity {
      */
     private static final String[][] LANGS = {
             {"uk", "Українська"},
+            {"ru", "Русский"},
+            {"uz", "Oʻzbekcha"},
             {"en", "English"},
     };
 

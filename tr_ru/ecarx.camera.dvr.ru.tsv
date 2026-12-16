@@ -1,0 +1,70 @@
+array	ar_capture	Снимок
+array	ar_finish	Стоп
+array	ar_other_again	Ещё
+array	ar_start	Старт
+array	ar_to_gallery	Галерея
+string	app_name	Камера
+string	close_recording	Стоп запись
+string	dialog_text_body_format	Форматировать?
+string	dialog_text_button_cancel	Отмена
+string	dialog_text_button_confirm	ОК
+string	duration_set_success	Время записи задано
+string	emergency_set_success	Время экстренной записи задано
+string	open_recording	Запись
+string	resolution_set_success	Разрешение задано
+string	setting_btn_text_dvr_format_sdcard	Формат
+string	setting_text_dvr_audio_record	Звук DVR
+string	setting_text_dvr_format_sdcard	Формат карты
+string	setting_text_dvr_video_record	Регистратор
+string	setting_text_real_time_location	Местоположение
+string	setting_text_real_time_speed	Скорость
+string	setting_text_shutter_sound	Звук снимка
+string	setting_text_time_token	Таймер
+string	setting_text_video_record_time	Длина видео
+string	setting_text_video_record_time_five	5 минут
+string	setting_text_video_record_time_one	1 мин
+string	setting_text_video_record_time_three	3 мин
+string	setting_text_video_resolution	Качество
+string	textID_btn_done	Готово
+string	textID_btn_edit	Изм.
+string	textID_btn_i_know	Понятно
+string	textID_btn_restore	Сброс
+string	textID_camera_streaming_adjust_info	Потяните, чтобы изменить размер
+string	textID_camera_streaming_press_3s	Держите 3 с
+string	textID_camera_streaming_reminder	Удерживайте 3 с, чтобы изменить размер.
+string	textID_toast_gif_complete	GIF готов. Смотрите в галерее GIF.
+string	textID_toast_gif_loading	Создаётся GIF. Всего 1. Подождите…
+string	textID_toast_gifs_loading	Создаётся GIF. Всего: %d. Подождите…
+string	text_call_offhook	Линия занята, повторите позже
+string	text_camera_id_not_exist_dvr	Не переключить: нет DVR.
+string	text_camera_id_not_exist_front_more	Передняя камера
+string	text_camera_id_not_exist_inner	Не переключить: нет камеры для чата.
+string	text_camera_id_not_exist_inner_more	Камера салона
+string	text_camera_id_not_exist_more	Других камер нет
+string	text_camera_id_not_exist_rear_more	Задняя камера
+string	text_camera_state_disconnected	Камера отключена
+string	text_camera_state_error	Ошибка камеры, код %d
+string	text_emergency_video_recorder_failed	Сбой экстренной записи
+string	text_emergency_video_recorder_finish	Экстренная запись готова
+string	text_emergency_video_recorder_start	Экстренная запись начата
+string	text_gif	GIF
+string	text_gif_composite_error_exception_with_number	Ошибка GIF. Неизвестный сбой. В очереди ещё: %d.
+string	text_gif_composite_error_file_to_small_with_number	Ошибка GIF. Файл слишком мал. В очереди ещё: %d.
+string	text_gif_composite_error_time_to_short_with_number	Ошибка GIF. Запись слишком короткая. В очереди ещё: %d.
+string	text_gif_composite_error_with_number	Ошибка GIF. В очереди ещё: %d.
+string	text_gif_composite_start	Создаётся GIF. Подождите…
+string	text_memory_not_enough	Мало памяти, освободите место
+string	text_overlay_unit_car_speed	%dкм/ч
+string	text_permission_denied	Нет доступа
+string	text_photo	Фото
+string	text_time_lapse	Таймлапс
+string	text_time_taken	Время
+string	text_video	Видео
+string	user_agreement_cancel	Отказаться
+string	user_agreement_confirm	Принять
+string	user_agreement_content	        По действующим законам зоны военного управления, объекты оборонной науки и техники, партийные и государственные органы уездного уровня и выше могут составлять государственную тайну, а изображения лиц и номерных знаков вне автомобиля являются персональными данными других людей и охраняются законом. Поскольку функция записывает изображение снаружи, при её включении и передаче записей строго соблюдайте требования законов, чтобы не нарушить государственную тайну и права других лиц. Записи хранятся в устройстве автомобиля, Zeekr не получает и никак не использует эти данные. \n        Вы ясно поняли всё выше и согласны включить функцию?
+string	user_agreement_title	Инструкция
+string	video_stop_hint	Запись сохранена
+string	zeekr_back	назад
+string	zeekr_cancel	отмена
+string	zeekr_show_psw	показать

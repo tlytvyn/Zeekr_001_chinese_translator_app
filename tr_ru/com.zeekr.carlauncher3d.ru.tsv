@@ -1,0 +1,47 @@
+string	cancel	Отмена
+string	car_skin_data	Виниловая плёнка
+string	car_suspension_adjust	Подвеска
+string	car_suspension_disable	Режим домкрата: подвеску регулировать нельзя
+string	close	Закр.
+string	copilot_seat	«Кресло пассажира»
+string	enter_wash_mode	Режим мойки
+string	error_a11y_label	Ошибка: неверно
+string	i_known	Понятно
+string	main_driver_seat	«Кресло водителя»
+string	mode_switch_exit	Выйти
+string	mode_switch_open	Вкл.
+string	neutral_gear_tip_content	1. На конвейерной мойке сложите зеркала и включите N. Оставайтесь в машине: при выходе включится P.\n2. Если Auto Hold выключен, можно включить N.\n3. Если Auto Hold включён, сначала выключите его, затем включите N.\nПримечание: в P отстегните ремень водителя или сильно нажмите тормоз, чтобы выключить Auto Hold
+string	neutral_gear_tip_title	О нейтрали (N)
+string	pet_mode	Питомец
+string	pet_mode_remind	Питомец
+string	pet_remind_know	Понятно
+string	pet_remind_not_airy_content	Свежий воздух, чтобы питомцу легко дышалось
+string	pet_remind_not_airy_title	Вентиляция
+string	pet_remind_not_careful_content	Двери, окна, экран и голос заблокированы
+string	pet_remind_not_careful_title	Блокировка
+string	pet_remind_not_exception_content	Оповестит владельца и откроет окна\nпри низком заряде или выходе из режима
+string	pet_remind_not_exception_title	Защита
+string	pet_remind_sub_title	Только для животных. Не оставляйте детей одних в машине
+string	pet_remind_temperature_content	Климат поддерживает комфорт питомца
+string	pet_remind_temperature_title	Температура
+string	rest_driver	Отдых водителя
+string	rest_driver_tips	Режим отдыха регулирует «Кресло водителя». Будьте осторожны
+string	rest_mode	Отдых
+string	rest_mode_text	Режим отдыха регулирует «Кресло водителя». Будьте осторожны
+string	rest_passenger	Отдых пассажира
+string	rest_select_tips	Режим отдыха регулирует %1$s. Осторожно
+string	row_front_seat	«Передние кресла»
+string	seat	Кресла
+string	seat_adjustment_in_progress_please_waiting	Кресло настраивается
+string	start	Вкл.
+string	wash_car_outside_exit_simple_txt	Для выхода из режима мойки откройте физическим или телефонным ключом (Bluetooth подключён)
+string	wash_car_outside_exit_title	Выход снаружи
+string	wash_car_outside_exit_txt	1. Откройте физическим или телефонным ключом (Bluetooth подключён), чтобы выйти из режима мойки\n2. После открытия удерживайте кнопку замка на ручке двери 6 с для выхода из режима
+string	wash_exit_title	Выход
+string	wash_exit_txt	Выход из режима мойки отключит комфорт на стоянке и вернёт все функции
+string	wash_mode	Мойка
+string	wash_mode_text	В режиме мойки включается комфорт на стоянке, климат переходит на рециркуляцию, окна, багажник и крышка зарядного порта закрываются. Отключаются: бесключевой доступ, кнопка крышки порта, автодворники, предупреждения о препятствиях, отпирание при подходе и запирание при уходе.\n\nПримечание: режим отключается сам на скорости выше 15 км/ч.\n\nАвтомойка: заряд должен быть выше 20%, не двигайте машину, иначе режим отключится при выходе водителя. На конвейерной мойке сложите зеркала и включите N. Оставайтесь в машине: при выходе включится P.
+string	zeekr_back	назад
+string	zeekr_cancel	отмена
+string	zeekr_loading	загрузка…
+string	zeekr_show_psw	показать
