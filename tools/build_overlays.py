@@ -209,6 +209,8 @@ def width_report(short, strings, arrays):
 # here, create tr_<code>/ and add a button in app/src/com/zeekrenglish/MainActivity.java (LANGS).
 LANGS = {
     "uk": {"dir": "tr_uk", "priority": 30, "label": "Ukrainian"},
+    "ru": {"dir": "tr_ru", "priority": 31, "label": "Russian"},
+    "uz": {"dir": "tr_uz", "priority": 32, "label": "Uzbek"},
 }
 
 

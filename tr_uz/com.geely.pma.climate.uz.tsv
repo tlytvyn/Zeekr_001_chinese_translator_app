@@ -1,0 +1,65 @@
+array	wind_mode_content	Erkin ‖ Yoyish ‖ Nuqta ‖ Chetga
+string	app_name	Iqlim
+string	at_least_one_vent_open_driver	Haydovchi deflektoridan biri ochiq qolsin
+string	at_least_one_vent_open_passenger	Yoʻlovchi deflektoridan biri ochiq qolsin
+string	back_row	Orqa
+string	close_fragrance_by_close_driver_right_vent	Deflektor yopildi, atir oʻchirildi
+string	content_desc_auto	AVTO
+string	content_desc_disabled	OʻCHIRILGAN
+string	content_desc_inner	ICHKI
+string	content_desc_off	OʻCHIQ
+string	content_desc_outer	TASHQI
+string	crashinfo	Ilovada xato, qayta ishga tushiriladi
+string	done	Tayyor
+string	fragrance_install	Atir oʻrnatilsin yoki almashtirilsinmi?
+string	fragrance_install_tips1	1-qadam: qoʻlqop qutisini ochib, tugmani oʻngga suring
+string	fragrance_install_tips2	2-qadam: atir qutisini pastga oling va kapsulani qoʻying
+string	fragrance_install_title	Oʻrnatish
+string	fragrance_low_toast	Atir kam qoldi, almashtiring
+string	fragrance_related_text	Atir yoqilsa, deflektorlar ham ochiladi
+string	fragrance_slot_low_notice	%1$s-uya [%2$s] atiri tugadi, almashtiring
+string	fragrance_system	Atirlash
+string	front_row	Old
+string	game_view_content_description	Oʻyin oynasi
+string	heat	Isitish
+string	left_driver_vent_open	Avval yuzga puflashni yoqing
+string	low_config_tips	Avval yuzga yoki oyoqqa puflashni yoqing
+string	no_fragrance_installed	Atir yoʻq
+string	rapid_cool	Tez sovitish
+string	rapid_hot	Tez isitish
+string	right_passenger_vent_open	Yoʻlovchi puflashini yoqing
+string	seat_all_close	Oʻchiq
+string	setting_overheat_protection_content	Diqqat! Bolalar va hayvonlarni mashinada qoldirmang! Qizishdan himoya jarohat yoki oʻlimni oldini olmaydi
+string	sync	Sinxr.
+string	tab_climate	Iqlim
+string	tab_fragrance	Atir
+string	tab_seat	Oʻrindiq
+string	temperature_high	Yuqori
+string	temperature_low	Past
+string	temperature_off	OʻCHIQ
+string	textID_climate_auto_refresh_hint	Tetiklashtiruvchi atir kerak (masalan, 9-raqam). Haydovchi charchasa, u oʻzi yoqiladi
+string	textID_climate_auto_refresh_option	Charchoqda tetik
+string	textID_climate_co2_level_info	Salondagi CO₂ ni kuzatadi va ogohlantiradi
+string	textID_climate_co2_level_option	CO₂ nazorati
+string	textID_climate_fra_intensity	Kuchi
+string	textID_climate_head_climate_settings	Iqlim
+string	textID_climate_head_fra_system	Atirlash
+string	textID_climate_open_window_info	Ochiq oyna iqlimga xalaqit bersa, ogohlantiradi
+string	textID_climate_open_window_option	Oyna nazorati
+string	textID_climate_over_protect_info	Chiqqaningizdan soʻng 24 soatgacha salon 40℃ dan past turadi. Quvvat 20% va past boʻlsa ishlamaydi
+string	textID_climate_over_protect_option	Qizishdan himoya
+string	textID_climate_title_air_quality	Havo sifati
+string	textID_general_close	Yopish
+string	text_fragrance_off	Oʻchiq
+string	text_pm25	PM2.5 nazorati
+string	text_pm25_content	Salondagi PM2.5 ni kuzatadi va ogohlantiradi
+string	text_steering_heating	Rulni avto isitish
+string	text_steering_heating_content	Sovuqda rulni isitadi. Eco rejimida ishlamaydi
+string	tips_touch_climate_move	Ikki marta bosing: havo yopiladi
+string	toast_wash_mode_on	Hozir boʻlmaydi. Yuvish rejimidan chiqing
+string	unknown_fragrance	Nomaʼlum
+string	vent	Shamol
+string	zeekr_back	orqaga
+string	zeekr_cancel	bekor
+string	zeekr_loading	yuklanmoqda…
+string	zeekr_show_psw	koʻrsatish

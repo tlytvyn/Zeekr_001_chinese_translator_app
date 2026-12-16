@@ -1,0 +1,135 @@
+string	answer	Ответить
+string	bt_not_connect	Нет Bluetooth
+string	btn_bt_connect	Подключить
+string	btn_bt_phone	Телефон BT
+string	btn_online	В сети
+string	btn_online_phone	Интернет
+string	call_state_call_active	Разговор
+string	call_state_call_ended	Завершён
+string	call_state_call_ending	Завершение
+string	call_state_call_ringing	Звонок
+string	call_state_connecting	Соединение
+string	call_state_dialing	Набор
+string	call_state_hold	Удержание
+string	calling_now	Вызов…
+string	calllog_all	Все
+string	calllog_missed	Пропущенные
+string	can_not_call_again_when_calling	Идёт вызов
+string	can_not_call_your_number	Нельзя звонить себе
+string	can_not_make_call	Вызов невозможен
+string	can_not_make_call_no_hfp	Bluetooth не подключён
+string	can_not_make_more_call	Больше вызовов нельзя
+string	cancel	Отмена
+string	cancel_favorites	Убрать
+string	clear_fav	Очистить
+string	company	Работа
+string	conference_call	Конф-связь
+string	connect	Связь
+string	connect_bluetooth_before_call	Сначала подключите Bluetooth
+string	contact_address_label	Адрес
+string	contact_email_label	Почта
+string	contact_phone_label	Тел.
+string	contacts	Контакты
+string	contacts_are_not_synchronized	Нет синхронизации
+string	contacts_more	Слишком много контактов
+string	contacts_sync_complete	Готово
+string	contacts_sync_fail	Ошибка синхронизации. Разрешите доступ к контактам на телефоне
+string	contacts_sync_no_support	Синхронизация выключена в телефоне
+string	contacts_unable_sync	Ошибка
+string	customization	Другое
+string	delete	Удал.
+string	delete_all_favorite	Избранное очищено
+string	delete_all_favorites_fail	Не удалось очистить
+string	delete_favorite	Удалено
+string	delete_personal_favorite	Убрать
+string	dial_fail	Ошибка
+string	dial_pad	Набор
+string	dialing_call	Вызов
+string	enter_again	Неверный номер, введите снова
+string	error_a11y_label	Ошибка: неверно
+string	favorites_show_more_than	До 100 избранных контактов
+string	fax_home	Дом. факс
+string	fax_work	Раб. факс
+string	go_to_connect	Связать
+string	hang_up	Сброс
+string	hang_up_answer	Сбросить и ответить
+string	hide	Скрыть
+string	hold_answer	Удерж. и ответить
+string	holding	Ждёт
+string	home	Дом
+string	incoming_call	Входящий
+string	just_now	Сейчас
+string	main_contacts	Контакты
+string	main_dial	Клавиши
+string	main_favorites	Избранное
+string	main_recent	Недавние
+string	minutes_ago	мин назад
+string	mobile_phone	Моб.
+string	mute	Без зв.
+string	no_collection	Нет избранных. Добавьте в «Контактах»
+string	no_contact	Нет контактов
+string	no_matched_contact	Не найдено
+string	no_missed_recent	Нет пропущенных
+string	no_recent	Нет вызовов
+string	no_sim_card	Нет SIM
+string	not_dialing_call	Нет исходящих
+string	not_incoming_call	Нет входящих
+string	others	Иное
+string	pager	Пейджер
+string	phone_app_name1	Тел.
+string	phone_app_name2	Телефон BT
+string	phone_is_use_please_try_again	Телефон занят, повторите позже
+string	phone_label_with_info	" %1$s  ·  %2$s "
+string	please_make_call_later	Позвоните позже
+string	private_call	На телефон
+string	private_calling	На телефоне
+string	remove_all_favor_tips	Очистить всё избранное?
+string	remove_contact_favor_contact_tips	Убрать %1$s (%2$s) из избранного?
+string	remove_favor_contact_tips	Убрать %1$s (%2$s) из списка избранных?
+string	ring_is_off	Звонок выключен
+string	search	Поиск
+string	search_contact	Поиск контакта
+string	search_count	Найдено контактов: %1$d
+string	search_empty	Контакты не найдены
+string	search_zero_count	Найдено: 0
+string	special_dialing_on_phone	Наберите на телефоне
+string	strNetworkTipsCancelBtn	Отмена
+string	strNetworkTipsConfirmBtn	Далее
+string	strNetworkTipsMessage	Включён мобильный интернет. Скачивать дальше?
+string	strNetworkTipsTitle	О сети
+string	strNotificationClickToContinue	Далее
+string	strNotificationClickToInstall	Установить
+string	strNotificationClickToRetry	Повторить
+string	strNotificationClickToView	Открыть
+string	strNotificationDownloadError	Ошибка
+string	strNotificationDownloadSucc	Загружено
+string	strNotificationDownloading	Загрузка…
+string	strNotificationHaveNewVersion	Обновление
+string	strToastCheckUpgradeError	Ошибка проверки, повторите позже
+string	strToastCheckingUpgrade	Проверка обновлений…
+string	strToastYourAreTheLatestVersion	Обновлений нет
+string	strUpgradeDialogCancelBtn	Позже
+string	strUpgradeDialogContinueBtn	Далее
+string	strUpgradeDialogFeatureLabel	Что нового
+string	strUpgradeDialogFileSizeLabel	Размер
+string	strUpgradeDialogInstallBtn	Уст.
+string	strUpgradeDialogRetryBtn	Снова
+string	strUpgradeDialogUpdateTimeLabel	Дата
+string	strUpgradeDialogUpgradeBtn	Обновить
+string	strUpgradeDialogVersionLabel	Версия
+string	switch_calls	Сменить
+string	sync	Синхр.
+string	syncing	Синхр.…
+string	tipkc2_btn_text	%1$s(%2$ds)
+string	title_select_call_type	Способ вызова
+string	today	Сегодня
+string	unknown	Неизв.
+string	unknown_call	Неизвестный
+string	unknown_number	Нет номера
+string	use_online_phone	Bluetooth не подключён\nТелефон BT недоступен\nПопробуйте интернет-вызов
+string	voicemail	Голосовая почта
+string	yesterday	Вчера
+string	zeekr_back	назад
+string	zeekr_cancel	отмена
+string	zeekr_loading	загрузка…
+string	zeekr_show_psw	показать

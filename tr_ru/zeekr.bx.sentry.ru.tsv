@@ -1,0 +1,57 @@
+string	app_name	Охрана
+string	cancel	Отмена
+string	check	Смотр.
+string	common_confirm	ОК
+string	common_know	Понятно
+string	confirm	ОК
+string	error_a11y_label	Ошибка: неверно
+string	gif_record_text	Запись
+string	guard_mode	Охрана
+string	guide	Режим охраны расходует батарею и отключается при заряде ниже 20%. При срабатывании звучит громкая сирена, поэтому не оставляйте людей и животных в машине.
+string	guide_page1_desc	Наблюдение начинается через 30 секунд после запирания. Если рядом человек или есть необычная вибрация, записывается минута видео до и после.
+string	guide_page1_desc2	При вибрации мигает аварийка и звучит гудок, в приложение приходит сигнал.
+string	guide_page1_title	Принцип
+string	guide_page2_desc	Отключается при заряде ниже 20%.
+string	guide_page2_desc2	Для экономии энергии режим включён только на текущий раз. Он отключается при начале движения; в следующий раз включите снова.
+string	guide_page2_title	Автовыкл.
+string	guide_page3_desc	Без USB-накопителя доступно до 8 ГБ встроенной памяти. Когда она заполнена, удаляются самые старые видео.
+string	guide_page3_desc2	Чтобы беречь встроенную память, вставьте USB-накопитель, как показано. Формат FAT32, объём до 256 ГБ.
+string	guide_page3_title	Вставьте USB
+string	guide_page4_desc	• При плохом свете или грязных камерах обнаружение хуже. \n• Медленные прохожие могут вызывать ложные сигналы. \n• Лёгкие царапины и стуки не фиксируются. \n• Охрана недоступна в режимах питомца, отдыха и других.
+string	guide_page4_desc_2	Внимание: при срабатывании звучит громкая сирена, не оставляйте людей и животных внутри. Ведётся видеозапись; используйте только там, где это разрешено законом.
+string	guide_page4_title	Ограничения
+string	hv_failure	Сбой системы, включить нельзя. Обратитесь в сервис
+string	i_konw	Понятно
+string	konw	Понятно
+string	never_no_hint	Не показывать
+string	no_usb_found	Охрана включена, но USB не найден. Сигналы работают, видео не сохраняется. Проверьте:\n· USB вставлен правильно \n· Объём от 512 МБ до 256 ГБ \n· Формат FAT32 \n· Накопитель исправен
+string	percent	Готово: %s %%
+string	report_hint	*Объекты у места стоянки могут определяться неверно. В ранней версии обнаружение дорабатывается
+string	safe_security_sentinel_mode_user_agreement	Соглашение
+string	safe_security_sentinel_mode_user_agreement_content	Во включённом режиме наружные камеры записывают и обрабатывают данные. Соблюдайте местные законы и используйте функцию только там, где это разрешено; иначе ответственность несёте вы.
+string	sentinel_mode_description_1	Принцип
+string	sentinel_mode_description_10	При срабатывании звучит громкая сирена, не оставляйте людей и животных в машине. Ведётся видеозапись; не используйте в общественных местах
+string	sentinel_mode_description_3	Уведомления
+string	sentinel_mode_description_4	Включите уведомления ZEEKR, чтобы сразу узнавать о состоянии машины
+string	sentinel_mode_description_5	Вставьте USB
+string	sentinel_mode_description_7	Расход
+string	sentinel_mode_description_8	Функция расходует энергию и отключается при заряде ниже 20%. Для экономии включается только на текущий раз
+string	sentinel_mode_description_9	Важно
+string	sentry_is_aactive	Охрана активна
+string	sentry_mode	Охрана
+string	sentry_mode_activation	Охрана активна
+string	sentry_mode_report	Отчёт охраны
+string	sentry_mode_text	Режим охраны
+string	sentry_report_alarm	Опасных событий: %1$s.
+string	sentry_report_alert	Малых рисков: %1$s, 
+string	sentry_report_norisk	Рисков не обнаружено. Счастливого пути.
+string	sentry_report_time	Машина под охраной %1$s ч %2$s мин, 
+string	sentry_report_usbr	USB-накопитель медленный, записи могут теряться. Замените его.
+string	soc_insufficient	Низкий заряд, включить нельзя. Нужно выше 25%
+string	usb_insufficient	Мало места на USB, записи могут не сохраниться. Освободите место
+string	usb_not_space	Охрана включена. На USB меньше 2 ГБ (менее 10 минут записи). Освободите место
+string	usb_storage_slow	Охрана включена. USB медленный, записи могут быть неполными. Требования к накопителю см. в руководстве
+string	zeekr_back	назад
+string	zeekr_cancel	отмена
+string	zeekr_loading	загрузка…
+string	zeekr_show_psw	показать

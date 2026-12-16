@@ -1,0 +1,135 @@
+string	answer	Javob
+string	bt_not_connect	Bluetooth yoʻq
+string	btn_bt_connect	Ulash
+string	btn_bt_phone	BT telefon
+string	btn_online	Onlayn
+string	btn_online_phone	Onlayn
+string	call_state_call_active	Suhbat
+string	call_state_call_ended	Tugadi
+string	call_state_call_ending	Tugamoqda
+string	call_state_call_ringing	Jiringlash
+string	call_state_connecting	Ulanmoqda
+string	call_state_dialing	Terilmoqda
+string	call_state_hold	Kutishda
+string	calling_now	Chaqirilmoqda…
+string	calllog_all	Barchasi
+string	calllog_missed	Javobsiz
+string	can_not_call_again_when_calling	Qoʻngʻiroq davom etmoqda
+string	can_not_call_your_number	Oʻzingizga boʻlmaydi
+string	can_not_make_call	Chaqirib boʻlmaydi
+string	can_not_make_call_no_hfp	Bluetooth ulanmagan
+string	can_not_make_more_call	Boshqa qoʻngʻiroq boʻlmaydi
+string	cancel	Bekor
+string	cancel_favorites	Olib tashlash
+string	clear_fav	Tozalash
+string	company	Ish
+string	conference_call	Konferensiya
+string	connect	Ulash
+string	connect_bluetooth_before_call	Avval Bluetooth ulang
+string	contact_address_label	Manzil
+string	contact_email_label	Pochta
+string	contact_phone_label	Tel.
+string	contacts	Kontakt
+string	contacts_are_not_synchronized	Sinxronlanmagan
+string	contacts_more	Kontaktlar juda koʻp
+string	contacts_sync_complete	Tayyor
+string	contacts_sync_fail	Sinxronlanmadi. Telefonda kontaktlarga ruxsat bering
+string	contacts_sync_no_support	Telefonda sinxronlash oʻchiq
+string	contacts_unable_sync	Xato
+string	customization	Maxsus
+string	delete	Oʻchir
+string	delete_all_favorite	Tanlanganlar boʻsh
+string	delete_all_favorites_fail	Tozalab boʻlmadi
+string	delete_favorite	Olib tashlandi
+string	delete_personal_favorite	Olib tashlash
+string	dial_fail	Ulanmadi
+string	dial_pad	Raqam
+string	dialing_call	Chaqiruv
+string	enter_again	Raqam xato, qayta kiriting
+string	error_a11y_label	Xato: notoʻgʻri
+string	favorites_show_more_than	100 tagacha tanlangan kontakt
+string	fax_home	Uy faksi
+string	fax_work	Ish faksi
+string	go_to_connect	Ulash
+string	hang_up	Tugat
+string	hang_up_answer	Tugatib javob
+string	hide	Yashir
+string	hold_answer	Kutib javob
+string	holding	Kutmoqda
+string	home	Uy
+string	incoming_call	Kiruvchi
+string	just_now	Hozir
+string	main_contacts	Kontakt
+string	main_dial	Raqamlar
+string	main_favorites	Tanlangan
+string	main_recent	Oxirgi
+string	minutes_ago	daq oldin
+string	mobile_phone	Mobil
+string	mute	Ovozsiz
+string	no_collection	Tanlanganlar yoʻq. «Kontaktlar»dan qoʻshing
+string	no_contact	Kontakt yoʻq
+string	no_matched_contact	Topilmadi
+string	no_missed_recent	Javobsizlar yoʻq
+string	no_recent	Qoʻngʻiroq yoʻq
+string	no_sim_card	SIM yoʻq
+string	not_dialing_call	Chiquvchi yoʻq
+string	not_incoming_call	Kiruvchi yoʻq
+string	others	Boshqa
+string	pager	Peyjer
+string	phone_app_name1	Tel.
+string	phone_app_name2	BT telefon
+string	phone_is_use_please_try_again	Telefon band, keyin urining
+string	phone_label_with_info	" %1$s  ·  %2$s "
+string	please_make_call_later	Keyinroq qiling
+string	private_call	Telefonga
+string	private_calling	Telefonda
+string	remove_all_favor_tips	Barcha tanlanganlar oʻchsinmi?
+string	remove_contact_favor_contact_tips	%1$s (%2$s) tanlanganlardan olinsinmi?
+string	remove_favor_contact_tips	%1$s (%2$s) tanlanganlar roʻyxatidan olinsinmi?
+string	ring_is_off	Jiringlash oʻchiq
+string	search	Qidir
+string	search_contact	Kontakt qidirish
+string	search_count	%1$d ta kontakt topildi
+string	search_empty	Kontakt topilmadi
+string	search_zero_count	0 ta topildi
+string	special_dialing_on_phone	Telefondan tering
+string	strNetworkTipsCancelBtn	Bekor
+string	strNetworkTipsConfirmBtn	Davom
+string	strNetworkTipsMessage	Mobil internetga oʻtildi. Yuklash davom etsinmi?
+string	strNetworkTipsTitle	Tarmoq
+string	strNotificationClickToContinue	Davom
+string	strNotificationClickToInstall	Oʻrnatish
+string	strNotificationClickToRetry	Qayta
+string	strNotificationClickToView	Koʻrish
+string	strNotificationDownloadError	Yuklanmadi
+string	strNotificationDownloadSucc	Yuklandi
+string	strNotificationDownloading	Yuklanmoqda
+string	strNotificationHaveNewVersion	Yangi talqin
+string	strToastCheckUpgradeError	Tekshirilmadi, keyin urining
+string	strToastCheckingUpgrade	Yangilanish tekshiruvi…
+string	strToastYourAreTheLatestVersion	Yangi talqin yoʻq
+string	strUpgradeDialogCancelBtn	Keyin
+string	strUpgradeDialogContinueBtn	Davom
+string	strUpgradeDialogFeatureLabel	Yangiliklar
+string	strUpgradeDialogFileSizeLabel	Hajmi
+string	strUpgradeDialogInstallBtn	Oʻrnat
+string	strUpgradeDialogRetryBtn	Qayta
+string	strUpgradeDialogUpdateTimeLabel	Sana
+string	strUpgradeDialogUpgradeBtn	Yangilash
+string	strUpgradeDialogVersionLabel	Talqin
+string	switch_calls	Almashtir
+string	sync	Sinxr.
+string	syncing	Sinxr.…
+string	tipkc2_btn_text	%1$s(%2$ds)
+string	title_select_call_type	Qoʻngʻiroq turi
+string	today	Bugun
+string	unknown	Nomaʼlum
+string	unknown_call	Nomaʼlum
+string	unknown_number	Nomaʼlum
+string	use_online_phone	Bluetooth ulanmagan\nBT telefon ishlamaydi\nOnlayn qoʻngʻiroqni sinang
+string	voicemail	Ovozli pochta
+string	yesterday	Kecha
+string	zeekr_back	orqaga
+string	zeekr_cancel	bekor
+string	zeekr_loading	yuklanmoqda
+string	zeekr_show_psw	koʻrsatish

@@ -1,0 +1,47 @@
+string	cancel	Bekor
+string	car_skin_data	Raqamli qoplama
+string	car_suspension_adjust	Osma sozlash
+string	car_suspension_disable	Domkrat rejimi: osmani sozlab boʻlmaydi
+string	close	Yopish
+string	copilot_seat	«Yoʻlovchi oʻrni»
+string	enter_wash_mode	Yuvish rejimi
+string	error_a11y_label	Xato: notoʻgʻri
+string	i_known	Tushunarli
+string	main_driver_seat	«Haydovchi oʻrni»
+string	mode_switch_exit	Chiqish
+string	mode_switch_open	Yoqish
+string	neutral_gear_tip_content	1. Konveyerli yuvishda oynalarni yigʻib, N ni yoqing. Mashinada qoling: chiqsangiz P yoqiladi.\n2. Auto Hold oʻchiq boʻlsa, N ni yoqish mumkin.\n3. Auto Hold yoqiq boʻlsa, avval uni oʻchiring, keyin N ni yoqing.\nEslatma: P da Auto Hold ni oʻchirish uchun haydovchi kamarini yeching yoki tormozni qattiq bosing
+string	neutral_gear_tip_title	Neytral (N) haqida
+string	pet_mode	Uy hayvoni
+string	pet_mode_remind	Uy hayvoni
+string	pet_remind_know	Tushunarli
+string	pet_remind_not_airy_content	Hayvoningiz erkin nafas olishi uchun toza havo
+string	pet_remind_not_airy_title	Shamollatish
+string	pet_remind_not_careful_content	Eshik, oyna, ekran va ovoz qulflangan
+string	pet_remind_not_careful_title	Qulflash
+string	pet_remind_not_exception_content	Quvvat kam boʻlsa yoki rejim oʻchsa\negasiga xabar beradi va oynani ochadi
+string	pet_remind_not_exception_title	Himoya
+string	pet_remind_sub_title	Faqat hayvonlar uchun. Bolalarni mashinada yolgʻiz qoldirmang
+string	pet_remind_temperature_content	Iqlim hayvoningizga qulaylik beradi
+string	pet_remind_temperature_title	Harorat
+string	rest_driver	Haydovchi dami
+string	rest_driver_tips	Dam olish rejimi «Haydovchi oʻrni»ni sozlaydi. Ehtiyot boʻling
+string	rest_mode	Dam olish
+string	rest_mode_text	Dam olish rejimi «Haydovchi oʻrni»ni sozlaydi. Ehtiyot boʻling
+string	rest_passenger	Yoʻlovchi dami
+string	rest_select_tips	Dam olish rejimi %1$s sozlaydi. Ehtiyot boʻling
+string	row_front_seat	«Old oʻrindiqlar»
+string	seat	Oʻrindiq
+string	seat_adjustment_in_progress_please_waiting	Oʻrindiq sozlanmoqda
+string	start	Yoqish
+string	wash_car_outside_exit_simple_txt	Yuvish rejimidan chiqish uchun kalit yoki telefon kaliti bilan oching (Bluetooth ulangan)
+string	wash_car_outside_exit_title	Tashqaridan chiqish
+string	wash_car_outside_exit_txt	1. Yuvish rejimidan chiqish uchun kalit yoki telefon kaliti bilan oching (Bluetooth ulangan)\n2. Ochilgach, chiqish uchun eshik tutqichidagi qulf tugmasini 6 s bosib turing
+string	wash_exit_title	Chiqish
+string	wash_exit_txt	Yuvish rejimidan chiqish turargoh qulayligini oʻchiradi va barcha funksiyalarni tiklaydi
+string	wash_mode	Yuvish
+string	wash_mode_text	Yuvish rejimida turargoh qulayligi yoqiladi, iqlim ichki aylanishga oʻtadi, oynalar, yukxona va quvvatlash qopqogʻi yopiladi. Oʻchiriladi: kalitsiz kirish, port qopqogʻi tugmasi, avto oyna tozalagich, toʻsiq ogohlantirishi, yaqinlashganda ochish va uzoqlashganda qulflash.\n\nEslatma: 15 km/soat dan yuqorida rejim oʻzi oʻchadi.\n\nAvtoyuvish: quvvat 20% dan yuqori boʻlsin va mashinani qimirlatmang, aks holda haydovchi chiqsa rejim oʻchadi. Konveyerli yuvishda oynalarni yigʻib, N ni yoqing. Mashinada qoling: chiqsangiz P yoqiladi.
+string	zeekr_back	orqaga
+string	zeekr_cancel	bekor
+string	zeekr_loading	yuklanmoqda
+string	zeekr_show_psw	koʻrsatish
